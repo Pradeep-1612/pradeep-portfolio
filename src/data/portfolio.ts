@@ -13,11 +13,11 @@ export const SKILL_GROUPS = [
     id: "ai",
     title: "AI Engineering",
     description:
-      "Knowledge of GenAI and LLM application development, prompt engineering, RAG pipelines, AI agents, and conversational AI workflows. Hands-on experience with IBM watsonx Orchestrate and IBM Bob for enterprise AI automation and orchestration.",
+      "Knowledge of LLM application development, RAG pipelines, LangGraph, AI agents, prompt engineering, and conversational AI workflows. Hands-on experience with IBM watsonx Orchestrate and IBM Bob for enterprise AI automation and orchestration.",
     items: [
-      "GenAI & LLM Concepts", "Prompt Engineering", "Few-Shot Prompting", "RAG Concepts",
-      "AI Agents & Tool Use", "LLM Evaluation Concepts", "Guardrails", "Conversational AI",
-      "AI Workflow Orchestration", "IBM watsonx Orchestrate", "IBM Bob",
+      "LLM", "RAG", "LangGraph", "AI Agents & Tool Use", "LLM Evaluation",
+      "Guardrails", "Conversational AI", "AI Workflow Orchestration", "GenAI",
+      "Prompt Engineering", "Few-Shot Prompting", "IBM watsonx Orchestrate", "IBM Bob",
     ],
   },
   {
