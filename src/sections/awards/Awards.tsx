@@ -1,6 +1,8 @@
 import { AWARDS } from "../../data/portfolio";
 import "./Awards.css";
 
+const TROPHY_IMAGE = "/thanks-ibm-trophies.png";
+
 const AWARD_ICONS: Record<string, string> = {
   IBM: "🏆",
   "Tata Consultancy Services": "⭐",
@@ -36,6 +38,26 @@ export default function Awards() {
             </div>
           ))}
         </div>
+
+        <figure className="awards-figure">
+          <a
+            href={TROPHY_IMAGE}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="awards-figure-link"
+            aria-label="Open the Thanks@IBM trophy case screenshot in full size"
+          >
+            <img
+              src={TROPHY_IMAGE}
+              alt="Thanks@IBM Trophy Case showing 8 earned trophies: Move with Speed, Use Science and Data, Trusted, Team Focused, Resourceful, Outcome Focused, Take Ownership, and Growth Minded"
+              className="awards-figure-img"
+              loading="lazy"
+            />
+          </a>
+          <figcaption className="awards-figure-caption">
+            Thanks@IBM Trophy Case: 8 trophies earned for IBM values, as recognised by colleagues.
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

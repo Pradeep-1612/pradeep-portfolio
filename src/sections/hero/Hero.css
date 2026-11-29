@@ -201,7 +201,6 @@
   font-size: 0.75rem;
   color: #6f6f6f;
 }
-
 @media (max-width: 672px) {
   .hero-section { padding: 3rem 0 2.5rem; min-height: auto; }
   .hero-title-sep { display: none; }

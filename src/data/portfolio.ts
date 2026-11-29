@@ -103,7 +103,7 @@ export const SKILL_GROUPS = [
 
 export const METRICS = [
   { value: "1,000+", label: "Enterprise trading partners served" },
-  { value: "1,500+", label: "Companies using self-service configuration" },
+  { value: "2,500+", label: "Companies using self-service configuration" },
   { value: "$700K", label: "Annual cost savings delivered" },
   { value: "70–90%", label: "Reduction in developer effort" },
   { value: "5×", label: "Faster data retrieval" },
@@ -190,11 +190,11 @@ export const PROJECTS = [
     title: "IBM Sterling B2B Integration SaaS Configuration Hub",
     subtitle: "Enterprise Self-Service Configuration Platform",
     company: "IBM",
-    impact: "1,500+ companies · 60% reduction in support · 25% faster configuration",
+    impact: "2,500+ companies · 60% reduction in support · 25% faster configuration",
     summary:
-      "Built a self-service configuration platform enabling 1,500+ companies to independently manage deployment settings for IBM Sterling B2B Integration SaaS — covering Maps, Code Lists, Connections, PGP Keys, and SSL Certificates — without requiring IBM support intervention.",
+      "Built a self-service configuration platform enabling 2,500+ companies to independently manage deployment settings for IBM Sterling B2B Integration SaaS — covering Maps, Code Lists, Connections, PGP Keys, and SSL Certificates — without requiring IBM support intervention.",
     problem:
-      "Every configuration change in IBM Sterling B2B Integration SaaS required raising a support ticket and waiting for IBM operations to action it manually. With 1,500+ enterprise customers, this created an enormous support queue, slow turnaround times, and poor customer experience.",
+      "Every configuration change in IBM Sterling B2B Integration SaaS required raising a support ticket and waiting for IBM operations to action it manually. With 2,500+ enterprise customers, this created an enormous support queue, slow turnaround times, and poor customer experience.",
     solution:
       "Designed a self-service configuration hub using Java Spring Boot APIs and an Angular frontend. Customers authenticate through IBM's IAM layer and can independently manage all configuration categories through a structured, validated UI. Validation rules are enforced at the API layer to prevent invalid configurations reaching production.",
     architecture: [
@@ -206,7 +206,7 @@ export const PROJECTS = [
       "Deployed on IBM Cloud with Kubernetes orchestration",
     ],
     outcomes: [
-      "1,500+ companies independently managing their configurations",
+      "2,500+ companies independently managing their configurations",
       "60% reduction in support intervention for configuration tasks",
       "25% reduction in average configuration completion time",
       "Near-elimination of manual operations work for standard config changes",
@@ -310,7 +310,7 @@ export const EXPERIENCE = [
       "Full-stack engineering and technical ownership across multiple IBM enterprise products, with experience in AI-enabled workflow orchestration, reusable architectures, automation platforms, and performance engineering. Designed and delivered scalable solutions with measurable business outcomes.",
     highlights: [
       "Designed and delivered an AI-enabled Partner Certificate Management Platform serving 1,000+ enterprise partners, integrating IBM watsonx Orchestrate for conversational certificate discovery and secure renewal workflows — driving ~$700K in annual savings.",
-      "Built IBM Sterling B2B Integration SaaS Configuration Hub for 1,500+ enterprise companies — 60% reduction in support load",
+      "Built IBM Sterling B2B Integration SaaS Configuration Hub for 2,500+ enterprise companies — 60% reduction in support load",
       "Led frontend performance engineering initiative — 75% page load reduction, 81% duplicate code elimination",
       "Designed reusable Feature Flag Framework — 95% reduction in per-flag implementation effort",
       "Engineered dual design system migration (Neutrino → Carbon) with zero feature delivery interruption",
@@ -415,7 +415,7 @@ export const PRINCIPLES = [
 export const AWARDS = [
   {
     title: "IBM Outstanding Technical Achievement Award",
-    year: "2023",
+    year: "2026",
     org: "IBM",
     context:
       "Recognised for engineering impact across the IBM Sterling B2B Integration platform — architectural contributions, performance improvements, and AI-Enabled Certificate Management Workflow Orchestration ",

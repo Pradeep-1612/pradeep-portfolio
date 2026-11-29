@@ -65,6 +65,36 @@
   line-height: 1.6;
   margin: 0;
 }
+.awards-figure {
+  margin: 2.5rem auto 0;
+}
+
+.awards-figure-link {
+  display: block;
+  border: 1px solid var(--portfolio-border);
+  background: #ffffff;
+  line-height: 0;
+  transition: border-color 0.15s;
+}
+.awards-figure-link:hover { border-color: var(--portfolio-accent); }
+.awards-figure-link:focus-visible { outline: 2px solid var(--portfolio-accent); outline-offset: 2px; }
+
+.awards-figure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3450 / 1878;
+}
+
+.awards-figure-caption {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--portfolio-muted);
+  text-align: center;
+}
+
+
 
 @media (max-width: 768px) {
   .awards-row { grid-template-columns: 1fr; }

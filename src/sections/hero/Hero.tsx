@@ -12,7 +12,7 @@ export default function Hero() {
           <h2 className="hero-title">
             Lead Software Engineer
             <span className="hero-title-sep"> · </span>
-            Full-Stack &amp; Backend Engineering
+            Full-Stack Engineering
             <span className="hero-title-sep"> · </span>
             Cloud &amp; Scalable Architecture
           </h2>

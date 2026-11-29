@@ -1,0 +1,45 @@
+.scroll-cue {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #f4f4f4;
+  background: rgba(38, 38, 38, 0.92);
+  border: 1px solid #525252;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  opacity: 1;
+  transition: opacity 0.2s, visibility 0.2s, background 0.15s, border-color 0.15s;
+}
+.scroll-cue:hover { background: #0f62fe; border-color: #0f62fe; }
+.scroll-cue:focus-visible { outline: 2px solid #78a9ff; outline-offset: 2px; }
+
+/* Hidden while the page is actively scrolling, so the label never flickers */
+.scroll-cue--hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+/* Bounce 3 times after each section change, then stop */
+.scroll-cue svg { animation: scrollCueBounce 1.2s ease-in-out 3; }
+
+@keyframes scrollCueBounce {
+  0%, 100% { transform: translateY(-2px); }
+  50%      { transform: translateY(2px); }
+}
+
+/* Small screens: icon-only round button (label stays in aria-label) */
+@media (max-width: 672px) {
+  .scroll-cue { right: 1rem; bottom: 1rem; width: 2.75rem; height: 2.75rem; padding: 0; }
+  .scroll-cue-label { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue svg { animation: none; }
+}
