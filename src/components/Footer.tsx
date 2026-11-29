@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="footer-inner">
           <div className="footer-brand">
             <span className="footer-name">Pradeep Reddy Juturu</span>
-            <span className="footer-tagline">Lead Software Engineer · Full-Stack & Backend Engineering · Cloud & Scalable Architecture</span>
+            <span className="footer-tagline">Lead Software Engineer · Full-Stack Engineering · Cloud & Scalable Architecture</span>
           </div>
           <div className="footer-links">
             <a href="mailto:juturupradeepkumarreddy@gmail.com" className="footer-link">Email</a>
